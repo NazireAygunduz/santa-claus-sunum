@@ -95,3 +95,8 @@ Ayrıntılı tasarım ve geliştirme notları: [PLAN.md](PLAN.md)
 
 Allen B. Downey, *The Little Book of Semaphores*, Bölüm 5.5 — "The Santa Claus problem".
 Kitap ücretsizdir: <https://greenteapress.com/wp/semaphores/>
+
+## 👥 Hazırlayanlar
+
+- [Nazire Aygündüz](https://github.com/NazireAygunduz)
+- [Hasan Şeker](https://github.com/lhasanseker)
